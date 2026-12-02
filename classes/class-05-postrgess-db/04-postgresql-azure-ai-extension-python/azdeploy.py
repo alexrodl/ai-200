@@ -3,7 +3,7 @@
 # =============================================================================
 
 rg = "ai-200-postgres-04"  # Resource Group name
-location = "centralus"       # Azure region for the resource group and Foundry (models)
+location = "westus3"       # Azure region for the resource group and Foundry (models)
 
 # =============================================================================
 # DON'T CHANGE ANYTHING BELOW THIS LINE.
@@ -126,7 +126,7 @@ def require_az_login() -> str:
 
 def derived_names(user_object_id: str) -> tuple[str, str]:
     user_hash = hashlib.sha1(user_object_id.encode("utf-8")).hexdigest()[:8]
-    return f"psql-azureai-{user_hash}", f"foundry-azureai-{user_hash}"
+    return f"psql-azureai2-{user_hash}", f"foundry-azureai-{user_hash}"
 
 
 def create_resource_group() -> bool:

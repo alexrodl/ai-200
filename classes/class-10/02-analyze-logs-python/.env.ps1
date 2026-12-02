@@ -1,0 +1,6 @@
+$env:APPLICATIONINSIGHTS_CONNECTION_STRING = "InstrumentationKey=e910decf-c207-4e40-83ae-725fea9e6f6f;IngestionEndpoint=https://eastus-8.in.applicationinsights.azure.com/;LiveEndpoint=https://eastus.livediagnostics.monitor.azure.com/;ApplicationId=36b67b3a-a335-4f5c-860f-80d6658669f7"
+$env:OTEL_SERVICE_NAME = "document-pipeline-app"
+$env:RESOURCE_GROUP = "ai-200-kql"
+$env:APPINSIGHTS_NAME = "appi-exercise-d6ca3672"
+$env:APPINSIGHTS_RESOURCE_ID = "/subscriptions/32f2e07f-811c-43e4-86cf-d577ec6c77e8/resourceGroups/ai-200-kql/providers/microsoft.insights/components/appi-exercise-d6ca3672"
+$env:ALERT_EMAIL = "alexdam1989@gmail.com"
